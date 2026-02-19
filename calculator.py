@@ -74,6 +74,7 @@ def run_cli() -> None:
         print("5) Potencia")
         print("6) Raiz cuadrada")
         print("0) Salir")
+        print("9) Saltar")
         choice = input("Elige opcion: ").strip()
         if choice == "0":
             break
